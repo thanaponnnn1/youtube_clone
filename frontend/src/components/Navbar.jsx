@@ -4,6 +4,7 @@ import { Search, Upload, Bell, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
+import logoImg from "./../assets/logo.png";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -52,9 +53,7 @@ function Navbar({ onMenuClick }) {
 
           <Link to="/" className="flex items-center gap-1">
             {/* YouTube-style Logo */}
-            <div className="bg-red-600 text-white px-2 py-1 rounded text-sm font-bold">
-              ▶
-            </div>
+            <img src={logoImg} alt="Logo" className="w-8 h-8" />
             <span className="font-bold text-lg hidden sm:block">
               ThanaponTube
             </span>
